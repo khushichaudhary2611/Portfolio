@@ -5,6 +5,13 @@ It showcases my skills, projects, and contact information with a clean and moder
 
 ---
 
+## 🔗 Live Demo
+
+👉 **Live Website:**  
+https://mk2631portfolio.netlify.app/
+
+---
+
 ## 👩‍💻 About the Project
 
 This portfolio is designed to represent my profile as a **Full Stack Web Developer**.  
@@ -58,7 +65,7 @@ This prevents empty or invalid submissions.
 
 ---
 
-## 🚀 How to Run the Project
+## 🚀 How to Run the Project Locally
 
 1. Clone the repository:
    ```bash
